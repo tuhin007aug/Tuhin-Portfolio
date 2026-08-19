@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tuhin Debnath | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth}
+body{background:#0b0f19;color:#fff;line-height:1.6}
+nav{position:fixed;top:0;width:100%;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;background:rgba(11,15,25,.95);z-index:1000;border-bottom:1px solid #222}
+.logo{font-size:24px;font-weight:bold;color:#00e5ff}
+nav ul{display:flex;list-style:none;gap:25px}
+nav ul li a{color:white;text-decoration:none;transition:.3s}
+nav ul li a:hover{color:#00e5ff}
+section{min-height:100vh;padding:110px 8% 60px;display:flex;justify-content:center;flex-direction:column}
+#home{background:radial-gradient(circle at top right,#12345a,#0b0f19 50%)}
+.hero{max-width:800px}
+.hero h1{font-size:clamp(45px,8vw,80px);margin-bottom:10px}
+.hero h1 span{color:#00e5ff}
+.hero h2{font-size:28px;color:#aaa;margin-bottom:20px}
+.hero p{font-size:18px;color:#ccc;max-width:650px}
+.btn{display:inline-block;margin-top:30px;padding:13px 28px;border-radius:30px;background:#00e5ff;color:#001014;text-decoration:none;font-weight:bold;transition:.3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 20px #00e5ff}
+#about{background:#101624}
+.section-title{font-size:42px;margin-bottom:35px}
+.section-title span{color:#00e5ff}
+.about-card{max-width:900px;padding:30px;background:#151d2d;border-radius:20px;border:1px solid #26344d}
+.about-card p{color:#ccc;font-size:18px;margin-bottom:20px}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:25px}
+.detail{background:#0d1422;padding:20px;border-radius:12px}
+.detail h3{color:#00e5ff;margin-bottom:5px}
+.project-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.project-card{background:#151d2d;padding:30px;border-radius:20px;border:1px solid #26344d;transition:.3s}
+.project-card:hover{transform:translateY(-8px);border-color:#00e5ff}
+.project-card h3{color:#00e5ff;font-size:25px;margin-bottom:15px}
+.project-card p{color:#bbb}
+#contact{background:#0b0f19}
+.contact-box{max-width:700px;background:#151d2d;padding:35px;border-radius:20px;border:1px solid #26344d}
+.contact-item{margin:18px 0;font-size:18px}
+.contact-item strong{color:#00e5ff}
+.contact-item a{color:white;text-decoration:none}
+.contact-item a:hover{color:#00e5ff}
+footer{text-align:center;padding:25px;background:#070a11;color:#888}
+@media(max-width:700px){nav{padding:15px 5%}nav ul{gap:12px;font-size:13px}section{padding-left:5%;padding-right:5%}.hero h1{font-size:48px}.section-title{font-size:34px}}
+</style>
+</head>
+<body>
+<nav><div class="logo">TD.</div><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<section id="home"><div class="hero"><h1>Hello, I'm <span>Tuhin Debnath</span></h1><h2>Computer Science Student</h2><p>I'm a 2nd-year Computer Science student from Naihati, passionate about technology and currently exploring Artificial Intelligence.</p><a href="#about" class="btn">Explore My Portfolio</a></div></section>
+<section id="about"><h2 class="section-title">About <span>Me</span></h2><div class="about-card"><p>Hi! I'm <strong>Tuhin Debnath</strong>, a Computer Science student from Naihati. I am currently in my 2nd year and interested in learning modern technologies, especially Artificial Intelligence.</p><div class="details"><div class="detail"><h3>Name</h3><p>Tuhin Debnath</p></div><div class="detail"><h3>Location</h3><p>Naihati</p></div><div class="detail"><h3>Branch</h3><p>Computer Science</p></div><div class="detail"><h3>Year</h3><p>2nd Year</p></div><div class="detail"><h3>Currently Learning</h3><p>Artificial Intelligence</p></div></div></div></section>
+<section id="projects"><h2 class="section-title">My <span>Projects</span></h2><div class="project-container"><div class="project-card"><h3>XYZ Project</h3><p>XYZ Project is one of my projects where I apply my programming and problem-solving skills while learning new technologies.</p><a href="#" class="btn">View Project</a></div></div></section>
+<section id="contact"><h2 class="section-title">Contact <span>Me</span></h2><div class="contact-box"><div class="contact-item"><strong>Phone:</strong> <a href="tel:8420116327">8420116327</a></div><div class="contact-item"><strong>Email:</strong> <a href="mailto:debnathtuhin75@gmail.com">debnathtuhin75@gmail.com</a></div></div></section>
+<footer><p>© 2026 Tuhin Debnath. All Rights Reserved.</p></footer>
+</body>
+</html>
